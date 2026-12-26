@@ -1,13 +1,13 @@
 # Hi there, I'm **Thej Venkat P** 👋
 
-I am Data Science Team Lead at **Emplay**, where I build Generative AI products that run in production on AWS. I joined as an intern in February 2025 and became team lead in September 2026.
+I am a Data Science Team Lead at **Emplay**, where I build Generative AI products that run in production on AWS. I joined as an intern in February 2025 and became a team lead in September 2026.
 
 ## 💼 What I work on
 
 - **AI tutoring:** a teaching assistant that uses the Socratic method to guide learners to the answer. It has launched at scale, and we are now building a more scalable version.
-- **Support automation:** a Generative AI support bot that is set up with a company's own data, that is built to scale as required.
+- **Support automation:** a Generative AI support bot that is set up with a company's own data and built to scale as required.
 - **Authentication and security:** Amazon Cognito, PKCE flows, token validation and security fixes.
-- **Team:** managing the team and training new interns and associates.
+- **Team:** managing my team and training new interns and associates.
 
 ## 💻 Skills
 
